@@ -65,7 +65,7 @@ const Footer = () => {
                             <ul>
                                 <li className='mb-5'><Link className='font-base md:font-semibold hover:text-[#eba312]' to="/privacy-policy">Privacy Policy</Link></li>
                                 <li className='mb-5'><Link className='font-base md:font-semibold hover:text-[#eba312]' to="/Terms-conditions">Terms &amp; Conditions</Link></li>
-                                <li className='mb-5'><Link className='font-base md:font-semibold hover:text-[#eba312]' to="/privacy-policy">Cookie Policy Fuck</Link></li>
+                                <li className='mb-5'><Link className='font-base md:font-semibold hover:text-[#eba312]' to="/privacy-policy">Cookie Policy</Link></li>
                             </ul>
                         </div>
                     </div>
